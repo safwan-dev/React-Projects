@@ -1,33 +1,47 @@
-# React Todo App
+# 📝 React Todo App
 
-A simple and interactive Todo Application built using **React.js**.  
-This project demonstrates the use of React components, props, and hooks like `useState` for managing application state.
+A simple and interactive Todo Application built using **React.js**.
 
-## Features
+This project demonstrates the implementation of React components, props, state management, and hooks by building a complete CRUD-based Todo application.
 
-- ✅ Add new todos
-- ✅ Display todos dynamically
-- ✅ Delete todos
-- ✅ Mark todos as completed
-- ✅ Component-based architecture
-- ⏳ Edit todos (coming soon)
-- ⏳ Filter todos (coming soon)
-- ⏳ Local storage support (coming soon)
+---
 
-## Technologies Used
+## 🚀 Features
+
+### Todo Management
+
+- Add new todos
+- Display todos dynamically
+- Delete todos
+- Edit existing todos
+- Mark todos as completed
+- Toggle completed/uncompleted status
+
+### Filtering
+
+- View all todos
+- View active todos
+- View completed todos
+
+---
+
+## 🛠️ Technologies Used
 
 - React.js
 - JavaScript (ES6+)
+- Vite
 - HTML
 - CSS
-- Vite
 
-## Project Structure
+---
+
+## 📂 Project Structure
 
 
 src
 │
 ├── components
+│ │
 │ ├── Header.jsx
 │ ├── TodoForm.jsx
 │ ├── TodoList.jsx
@@ -39,88 +53,85 @@ src
 └── main.jsx
 
 
-## How It Works
+---
 
-### Adding a Todo
+## ⚛️ React Concepts Used
 
-- User enters a task in the input field.
-- Clicking the Add button creates a new todo object.
-- The todo is stored inside React state using `useState`.
+### Components
 
-Example todo object:
+The application is divided into reusable components:
+
+### Header
+- Displays the application heading.
+
+### TodoForm
+- Handles user input.
+- Creates new todos.
+- Updates todo state.
+
+### TodoList
+- Receives todos through props.
+- Displays the list of todos dynamically.
+
+### TodoItems
+- Handles individual todo operations:
+  - Edit
+  - Delete
+  - Complete
+
+---
+
+## 🪝 Hooks Used
+
+### useState
+
+Used for managing application state:
+
+- Todo list
+- Input value
+- Editing state
+- Filtering state
+
+Example:
 
 ```javascript
+const [todos, setTodos] = useState([])
+📌 Todo Data Structure
+
+Each todo is stored as an object:
+
 {
   id: 123456,
   text: "Learn React",
   completed: false
 }
-Displaying Todos
-
-The TodoList component receives todos through props and renders each todo dynamically using JavaScript map().
-
-Deleting Todos
-
-Each todo has a Delete button.
-When clicked, the selected todo is removed from the todos state.
-
-Completing Todos
-
-Each todo contains a checkbox.
-
-When checked:
-
-The completed value changes to true.
-The todo text gets a line-through style.
-Installation and Setup
-
-Clone the repository:
-
+⚙️ Installation and Setup
+Clone Repository
 git clone <repository-url>
-
-Go to the project folder:
-
+Navigate to Project Folder
 cd todo-app
-
-Install dependencies:
-
+Install Dependencies
 npm install
-
-Run the development server:
-
+Run Development Server
 npm run dev
 
-Open the application in your browser:
+Application will run on:
 
 http://localhost:5173
-React Concepts Used
-Components
-
-The application is divided into reusable components:
-
-Header → Displays application title
-TodoForm → Handles adding new tasks
-TodoList → Displays the list of todos
-TodoItems → Displays individual todo items
-Hooks
-useState
-
-Used for managing:
-
-Todo list state
-Input field state
-
-Example:
-
-const [todos, setTodos] = useState([])
-Future Improvements
-Edit todo functionality
-Filter todos:
-All
-Active
-Completed
-Save todos using Local Storage
-Add animations
-Improve UI design
-Add dark mode
-Author
+🎯 Application Flow
+User Input
+    |
+    ↓
+TodoForm Component
+    |
+    ↓
+Update State
+    |
+    ↓
+TodoList Component
+    |
+    ↓
+TodoItems Component
+    |
+    ↓
+Edit / Delete / Complete Actions
