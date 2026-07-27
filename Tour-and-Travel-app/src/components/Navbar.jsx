@@ -1,5 +1,5 @@
 import React, { useState } from 'react'
-import { Link } from 'react-router-dom'
+import { Link, Route, Routes } from 'react-router-dom'
 import { HiOutlineMenu } from "react-icons/hi";
 
 function Navbar() {
@@ -14,7 +14,7 @@ function Navbar() {
         <nav className='flex justify-between items-center px-6
         py-4 bg-white shadow-md'>
             <div className='text-2xl font-bold text-blue-600 cursor-pointer'>
-                Tour and Travel
+                TravelGo
             </div>
             <div className='hidden md:flex items-center gap-8'>
                 <Link className='text-gray-700 font-medium hover:text-blue-600
