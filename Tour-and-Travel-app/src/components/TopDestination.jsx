@@ -1,4 +1,10 @@
 import React from 'react'
+import ParisImage from '../assets/Paris.jpg'
+import DubaiImage from '../assets/Dubai.jpg'
+import BaliImage from '../assets/Bali.jpg'
+import TurkeyImage from '../assets/Turkey.jpg'
+import SwitzerlandImage from '../assets/Switzerland.jpg'
+import MaldiveImage from '../assets/Maldives.jpg'
 
 function TopDestination() {
   return (
@@ -14,7 +20,7 @@ function TopDestination() {
       <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
         <div className="overflow-hidden rounded-xl shadow-lg">
           <img
-            src="src\assets\Paris.jpg"
+            src={ParisImage}
             alt="Paris"
             className="w-full h-72 object-cover hover:scale-110 
             transition duration-500"
@@ -22,35 +28,35 @@ function TopDestination() {
         </div>
         <div className="overflow-hidden rounded-xl shadow-lg">
           <img
-            src="src\assets\Dubai.jpg"
+            src={DubaiImage}
             alt="Dubai"
             className="w-full h-72 object-cover hover:scale-110 transition duration-500"
           />
         </div>
         <div className="overflow-hidden rounded-xl shadow-lg">
           <img
-            src="src\assets\Bali.jpg"
+            src={BaliImage}
             alt="Bali"
             className="w-full h-72 object-cover hover:scale-110 transition duration-500"
           />
         </div>
         <div className="overflow-hidden rounded-xl shadow-lg">
           <img
-            src="src\assets\Turkey.jpg"
+            src={TurkeyImage}
             alt="Turkey"
             className="w-full h-72 object-cover hover:scale-110 transition duration-500"
           />
         </div>
         <div className="overflow-hidden rounded-xl shadow-lg">
           <img
-            src="src\assets\Switzerland.jpg"
+            src={SwitzerlandImage}
             alt="Switzerland"
             className="w-full h-72 object-cover hover:scale-110 transition duration-500"
           />
         </div>
         <div className="overflow-hidden rounded-xl shadow-lg">
           <img
-            src="src\assets\Maldives.jpg"
+            src={MaldiveImage}
             alt="Maldives"
             className="w-full h-72 object-cover hover:scale-110 transition duration-500"
           />

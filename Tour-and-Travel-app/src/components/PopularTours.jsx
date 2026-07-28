@@ -1,5 +1,7 @@
 import React from 'react'
 import ParisImage from '../assets/Paris.jpg'
+import DubaiImage from '../assets/Dubai.jpg'
+import BaliImage from '../assets/Bali.jpg'
 
 function PopularTours() {
   return (
@@ -16,7 +18,7 @@ function PopularTours() {
         <div className="bg-white rounded-xl overflow-hidden shadow-lg 
         hover:shadow-2xl hover:-translate-y-2 transition-all duration-300">
           <img
-            src="src\assets\Paris.jpg"
+            src={ParisImage}
             alt="Paris"
             className="w-full h-64 object-cover"
           />
@@ -39,7 +41,7 @@ function PopularTours() {
         <div className="bg-white rounded-xl overflow-hidden shadow-lg hover:shadow-2xl 
         hover:-translate-y-2 transition-all duration-300">
           <img
-            src="src\assets\Dubai.jpg"
+            src={DubaiImage}
             alt="Dubai"
             className="w-full h-64 object-cover"
           />
@@ -61,7 +63,7 @@ function PopularTours() {
         <div className="bg-white rounded-xl overflow-hidden shadow-lg 
         hover:shadow-2xl hover:-translate-y-2 transition-all duration-300">
           <img
-            src="src\assets\Bali.jpg"
+            src={BaliImage}
             alt="Bali"
             className="w-full h-64 object-cover"
           />

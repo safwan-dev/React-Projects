@@ -1,5 +1,6 @@
 import React from 'react'
 import { Navbar } from '../components'
+import HunzaImage from '../assets/Hunza.jpg'
 
 function TourDetails() {
   return (
@@ -18,7 +19,7 @@ function TourDetails() {
       <section className="py-16 px-6">
         <div className="max-w-5xl mx-auto grid md:grid-cols-2 gap-10">
           <img
-            src="src\assets\Hunza.jpg"
+            src={HunzaImage}
             alt="Hunza Valley"
             className="rounded-lg shadow-lg w-full h-96 object-cover"
           />

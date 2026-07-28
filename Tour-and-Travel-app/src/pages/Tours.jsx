@@ -1,5 +1,8 @@
 import React from 'react'
 import { Navbar } from '../components'
+import HunzaImage from '../assets/Hunza.jpg'
+import SkarduImage from '../assets/Skardu.jpg'
+import SwatImage from '../assets/Swat.jpg'
 
 function Tours() {
   return (
@@ -21,7 +24,7 @@ function Tours() {
         <div className="grid md:grid-cols-3 gap-8">
           <div className="bg-white rounded-lg shadow-md overflow-hidden">
             <img
-              src="src\assets\Hunza.jpg"
+              src={HunzaImage}
               alt="Hunza Valley"
               className="w-full h-56 object-cover"
             />
@@ -45,7 +48,7 @@ function Tours() {
           </div>
           <div className="bg-white rounded-lg shadow-md overflow-hidden">
             <img
-              src="src\assets\Skardu.jpg"
+              src={SkarduImage}
               alt="Skardu"
               className="w-full h-56 object-cover"
             />
@@ -69,7 +72,7 @@ function Tours() {
           </div>
           <div className="bg-white rounded-lg shadow-md overflow-hidden">
             <img
-              src="src\assets\Swat.jpg"
+              src={SwatImage}
               alt="Swat Valley"
               className="w-full h-56 object-cover"
             />
